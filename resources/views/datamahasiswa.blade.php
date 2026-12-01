@@ -1,43 +1,29 @@
 @extends('layouts.backend')
 
-@sections('content')
+@section('content')
 
-    <div class="container text-center mt-4">
-        <h3>DataMahasiswa</h3>
-        <!-- On tables -->
-<table class="table theme-primary">...</table>
-<table class="table theme-accent">...</table>
-<table class="table theme-success">...</table>
-<table class="table theme-danger">...</table>
-<table class="table theme-warning">...</table>
-<table class="table theme-info">...</table>
-<table class="table theme-inverse">...</table>
-<table class="table theme-secondary">...</table>
+<div class="container text-center mt-4">
 
+    <h3>Data Mahasiswa</h3>
 
-<!-- On rows -->
-<tr class="theme-primary">...</tr>
-<tr class="theme-accent">...</tr>
-<tr class="theme-success">...</tr>
-<tr class="theme-danger">...</tr>
-<tr class="theme-warning">...</tr>
-<tr class="theme-info">...</tr>
-<tr class="theme-inverse">...</tr>
-<tr class="theme-secondary">...</tr>
+    <br>
 
+    <a href="/mahasiswa/create">Tambah Mahasiswa</a>
 
+    <br><br>
 
+    <table class="table">
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+        </tr>
 
-<!-- On cells (`td` or `th`) -->
-<tr>
-  <td class="theme-primary">...</td>
-  <td class="theme-accent">...</td>
-  <td class="theme-success">...</td>
-  <td class="theme-danger">...</td>
-  <td class="theme-warning">...</td>
-  <td class="theme-info">...</td>
-  <td class="theme-inverse">...</td>
-  <td class="theme-secondary">...</td>
-</tr>
+        <tr>
+            <td>1</td>
+            <td>Contoh Mahasiswa</td>
+        </tr>
+    </table>
 
+</div>
 
+@endsection

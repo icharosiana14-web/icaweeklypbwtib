@@ -13,4 +13,9 @@ class MahasiswaController extends Controller
 
         return view('datamahasiswa', compact('datas'));
     }
+
+    public function tambahMahsiswa()
+    {
+        return view('tambahmahasiswa');
+    }
 }
